@@ -1,0 +1,5 @@
+model,subcatchments,acres,nodes,links,street_links,outfalls,inlet_assignments,inlet_units,receiving_nodes,nonzero_clog,start,end,rain,ponding,pollutants
+3,48,103.5,74,76,36,2,31,47,23,,09/16/2019,09/20/2019,"Gage1 VOLUME 1:00 1.0 FILE ""Gage1.dat"" Gage1 IN",NO,0
+3a,48,105.655,75,77,36,3,31,43,23,ST27=80,05/18/2023,05/19/2023,Gage1 VOLUME 0:30 1.0 TIMESERIES 24-Hr_AnnualMaximum,NO,0
+3a_sep,48,105.655,75,77,36,3,31,43,23,ST27=80,09/16/2019,09/20/2019,"Gage1 VOLUME 1:00 1.0 FILE ""Gage1.dat"" Gage1 IN",NO,0
+3a_sep_alt,48,105.655,75,77,36,3,31,47,23,ST30=80,09/16/2019,09/20/2019,"Gage1 VOLUME 1:00 1.0 FILE ""Gage1.dat"" Gage1 IN",NO,0

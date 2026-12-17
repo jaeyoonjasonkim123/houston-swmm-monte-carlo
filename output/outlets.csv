@@ -1,0 +1,12 @@
+model,link,upstream,outfall,length_ft,upstream_invert_ft,outfall_invert_ft,inlet_offset_ft,outlet_offset_ft
+3,C1,SEM21,Out1,400,17.61,17.0,0,0
+3,C2,SEM5,Out2,400,24.34,24.0,0,0
+3a,C1,STM14,Out1,100,32.5,32.5,0,0
+3a,C2,STM10,Out2,100,30.85,30.85,0,0
+3a,C3,STM8,Out3,100,31.7,31.7,0,0
+3a_sep,C1,STM14,Out1,100,32.5,32.5,0,0
+3a_sep,C2,STM10,Out2,100,30.85,30.85,0,0
+3a_sep,C3,STM8,Out3,100,31.7,31.7,0,0
+3a_sep_alt,C1,STM14,Out1,100,32.5,32.5,0,0
+3a_sep_alt,C2,STM10,Out2,100,30.85,30.85,0,0
+3a_sep_alt,C3,STM8,Out3,100,31.7,31.7,0,0

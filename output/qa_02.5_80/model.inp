@@ -1,0 +1,909 @@
+[TITLE]
+;;Project Title/Notes
+SWMM Model Magnolia Park
+
+[OPTIONS]
+;;Option             Value
+FLOW_UNITS           CFS
+INFILTRATION         HORTON
+FLOW_ROUTING         DYNWAVE
+LINK_OFFSETS         DEPTH
+MIN_SLOPE            0
+ALLOW_PONDING        NO
+SKIP_STEADY_STATE    NO
+
+START_DATE           09/16/2019
+START_TIME           00:00:00
+REPORT_START_DATE    09/16/2019
+REPORT_START_TIME    00:00:00
+END_DATE             09/20/2019
+END_TIME             23:59:00
+SWEEP_START          01/01
+SWEEP_END            12/31
+DRY_DAYS             0
+REPORT_STEP             00:01:00
+WET_STEP             00:01:00
+DRY_STEP             01:00:00
+ROUTING_STEP            0:00:02.5
+RULE_STEP            00:00:00
+
+INERTIAL_DAMPING     PARTIAL
+NORMAL_FLOW_LIMITED  SLOPE
+FORCE_MAIN_EQUATION  H-W
+VARIABLE_STEP        0.75
+LENGTHENING_STEP     0
+MIN_SURFAREA         12.566
+MAX_TRIALS              32
+HEAD_TOLERANCE       0.005
+SYS_FLOW_TOL         5
+LAT_FLOW_TOL         5
+MINIMUM_STEP         0.5
+THREADS              1
+
+[EVAPORATION]
+;;Data Source    Parameters
+;;-------------- ----------------
+CONSTANT         0.0
+DRY_ONLY         NO
+
+[RAINGAGES]
+;;Name           Format    Interval SCF      Source    
+;;-------------- --------- ------ ------ ----------
+Gage1            VOLUME    1:00     1.0      FILE       "Gage1.dat" Gage1      IN   
+
+[SUBCATCHMENTS]
+;;Name           Rain Gage        Outlet           Area     %Imperv  Width    %Slope   CurbLen  SnowPack        
+;;-------------- ---------------- ---------------- -------- -------- -------- -------- -------- ----------------
+S1               Gage1            STM14            3.84     50       93       2        0                        
+S2               Gage1            STM15            3.78     50       88       2        0                        
+S3               Gage1            STM27            3.373    50       91       2        0                        
+S4               Gage1            STM28            3.47     50       91       2        0                        
+S5               Gage1            STM16            4.64     50       97       2        0                        
+S6               Gage1            STM29            3.66     50       93       2        0                        
+S7               Gage1            STM12            2.324    50       82       2        0                        
+S8               Gage1            STM12            1.213    50       55       2        0                        
+S9               Gage1            STM10            2.91     50       90       2        0                        
+S11              Gage1            STM11            0.53     50       27       2        0                        
+S12              Gage1            STM10            2.475    50       82       2        0                        
+S13              Gage1            STM35            4.594    50       106      2        0                        
+S14              Gage1            STM32            2.17     50       79       2        0                        
+S15              Gage1            STM9             0.520    50       47       2        0                        
+S16              Gage1            STM9             0.358    50       30       2        0                        
+S17              Gage1            STM33            0.691    50       35       2        0                        
+S18              Gage1            STM34            2.011    50       59       2        0                        
+S19              Gage1            STM35            1.079    50       49       2        0                        
+S20              Gage1            STM35            0.984    50       50       2        0                        
+S21              Gage1            STM36            1.439    50       46       2        0                        
+S22              Gage1            STM35            0.426    50       26       2        0                        
+S23              Gage1            STM36            0.242    50       20       2        0                        
+S24              Gage1            STM36            0.165    50       16       2        0                        
+S25              Gage1            STM36            1.765    50       68       2        0                        
+S26              Gage1            STM17            4.23     50       90       2        0                        
+S27              Gage1            STM30            3.313    50       84       2        0                        
+S28              Gage1            STM8             1.321    50       51       2        0                        
+S29              Gage1            STM8             1.202    50       49       2        0                        
+S32              Gage1            STM18            2.91     50       74       2        0                        
+S33              Gage1            STM31            3.22     50       83       2        0                        
+S34              Gage1            STM7             3.128    50       81       2        0                        
+S37              Gage1            STM1             3.37     50       95       2        0                        
+S38              Gage1            STM19            1.32     50       53       2        0                        
+S39              Gage1            STM3             3.211    50       95       2        0                        
+S40              Gage1            STM4             2.65     50       87       2        0                        
+S41              Gage1            STM5             3.323    50       89       2        0                        
+S42              Gage1            STM6             2.091    50       64       2        0                        
+S46              Gage1            STM2             0.668    50       32       2        0                        
+S47              Gage1            STM2             1.267    50       54       2        0                        
+S48              Gage1            STM20            1.523    50       62       2        0                        
+S49              Gage1            STM22            1.37     50       58       2        0                        
+S50              Gage1            STM23            2.1      50       63       2        0                        
+S51              Gage1            STM24            3.232    50       90       2        0                        
+S52              Gage1            STM25            4.23     50       105      2        0                        
+S53              Gage1            STM26            4.722    50       112      2        0                        
+S61              Gage1            STM21            1.18     50       52       2        0                        
+S62              Gage1            STM22            0.575    50       36       2        0                        
+S63              Gage1            STM22            0.84     50       36       2        0                        
+
+[SUBAREAS]
+;;Subcatchment   N-Imperv   N-Perv     S-Imperv   S-Perv     PctZero    RouteTo    PctRouted 
+;;-------------- ---------- ---------- ---------- ---------- ---------- ---------- ----------
+S1               0.01       0.1        0.05       0.1        25         OUTLET    
+S2               0.01       0.1        0.05       0.1        25         OUTLET    
+S3               0.01       0.1        0.05       0.1        25         OUTLET    
+S4               0.01       0.1        0.05       0.1        25         OUTLET    
+S5               0.01       0.1        0.05       0.1        25         OUTLET    
+S6               0.01       0.1        0.05       0.1        25         OUTLET    
+S7               0.01       0.1        0.05       0.1        25         OUTLET    
+S8               0.01       0.1        0.05       0.1        25         OUTLET    
+S9               0.01       0.1        0.05       0.1        25         OUTLET    
+S11              0.01       0.1        0.05       0.1        25         OUTLET    
+S12              0.01       0.1        0.05       0.1        25         OUTLET    
+S13              0.01       0.1        0.05       0.1        25         OUTLET    
+S14              0.01       0.1        0.05       0.1        25         OUTLET    
+S15              0.01       0.1        0.05       0.1        25         OUTLET    
+S16              0.01       0.1        0.05       0.1        25         OUTLET    
+S17              0.01       0.1        0.05       0.1        25         OUTLET    
+S18              0.01       0.1        0.05       0.1        25         OUTLET    
+S19              0.01       0.1        0.05       0.1        25         OUTLET    
+S20              0.01       0.1        0.05       0.1        25         OUTLET    
+S21              0.01       0.1        0.05       0.1        25         OUTLET    
+S22              0.01       0.1        0.05       0.1        25         OUTLET    
+S23              0.01       0.1        0.05       0.1        25         OUTLET    
+S24              0.01       0.1        0.05       0.1        25         OUTLET    
+S25              0.01       0.1        0.05       0.1        25         OUTLET    
+S26              0.01       0.1        0.05       0.1        25         OUTLET    
+S27              0.01       0.1        0.05       0.1        25         OUTLET    
+S28              0.01       0.1        0.05       0.1        25         OUTLET    
+S29              0.01       0.1        0.05       0.1        25         OUTLET    
+S32              0.01       0.1        0.05       0.1        25         OUTLET    
+S33              0.01       0.1        0.05       0.1        25         OUTLET    
+S34              0.01       0.1        0.05       0.1        25         OUTLET    
+S37              0.01       0.1        0.05       0.1        25         OUTLET    
+S38              0.01       0.1        0.05       0.1        25         OUTLET    
+S39              0.01       0.1        0.05       0.1        25         OUTLET    
+S40              0.01       0.1        0.05       0.1        25         OUTLET    
+S41              0.01       0.1        0.05       0.1        25         OUTLET    
+S42              0.01       0.1        0.05       0.1        25         OUTLET    
+S46              0.01       0.1        0.05       0.1        25         OUTLET    
+S47              0.01       0.1        0.05       0.1        25         OUTLET    
+S48              0.01       0.1        0.05       0.1        25         OUTLET    
+S49              0.01       0.1        0.05       0.1        25         OUTLET    
+S50              0.01       0.1        0.05       0.1        25         OUTLET    
+S51              0.01       0.1        0.05       0.1        25         OUTLET    
+S52              0.01       0.1        0.05       0.1        25         OUTLET    
+S53              0.01       0.1        0.05       0.1        25         OUTLET    
+S61              0.01       0.1        0.05       0.1        25         OUTLET    
+S62              0.01       0.1        0.05       0.1        25         OUTLET    
+S63              0.01       0.1        0.05       0.1        25         OUTLET    
+
+[INFILTRATION]
+;;Subcatchment   Param1     Param2     Param3     Param4     Param5    
+;;-------------- ---------- ---------- ---------- ---------- ----------
+S1               3.0        0.5        4          7          0         
+S2               3.0        0.5        4          7          0         
+S3               3.0        0.5        4          7          0         
+S4               3.0        0.5        4          7          0         
+S5               3.0        0.5        4          7          0         
+S6               3.0        0.5        4          7          0         
+S7               3.0        0.5        4          7          0         
+S8               3.0        0.5        4          7          0         
+S9               3.0        0.5        4          7          0         
+S11              3.0        0.5        4          7          0         
+S12              3.0        0.5        4          7          0         
+S13              3.0        0.5        4          7          0         
+S14              3.0        0.5        4          7          0         
+S15              3.0        0.5        4          7          0         
+S16              3.0        0.5        4          7          0         
+S17              3.0        0.5        4          7          0         
+S18              3.0        0.5        4          7          0         
+S19              3.0        0.5        4          7          0         
+S20              3.0        0.5        4          7          0         
+S21              3.0        0.5        4          7          0         
+S22              3.0        0.5        4          7          0         
+S23              3.0        0.5        4          7          0         
+S24              3.0        0.5        4          7          0         
+S25              3.0        0.5        4          7          0         
+S26              3.0        0.5        4          7          0         
+S27              3.0        0.5        4          7          0         
+S28              3.0        0.5        4          7          0         
+S29              3.0        0.5        4          7          0         
+S32              3.0        0.5        4          7          0         
+S33              3.0        0.5        4          7          0         
+S34              3.0        0.5        4          7          0         
+S37              3.0        0.5        4          7          0         
+S38              3.0        0.5        4          7          0         
+S39              3.0        0.5        4          7          0         
+S40              3.0        0.5        4          7          0         
+S41              3.0        0.5        4          7          0         
+S42              3.0        0.5        4          7          0         
+S46              3.0        0.5        4          7          0         
+S47              3.0        0.5        4          7          0         
+S48              3.0        0.5        4          7          0         
+S49              3.0        0.5        4          7          0         
+S50              3.0        0.5        4          7          0         
+S51              3.0        0.5        4          7          0         
+S52              3.0        0.5        4          7          0         
+S53              3.0        0.5        4          7          0         
+S61              3.0        0.5        4          7          0         
+S62              3.0        0.5        4          7          0         
+S63              3.0        0.5        4          7          0         
+
+[JUNCTIONS]
+;;Name           Elevation  MaxDepth   InitDepth  SurDepth   Aponded   
+;;-------------- ---------- ---------- ---------- ---------- ----------
+STM1             30.86      0          0          0          0         
+STM2             31.10      0          0          0          0         
+STM3             31.13      0          0          0          0         
+STM4             31.25      0          0          0          0         
+STM5             29.94      0          0          0          0         
+STM6             30.28      0          0          0          0         
+STM7             31.86      0          0          0          0         
+STM8             31.70      0          0          0          0         
+STM9             32.85      0          0          0          0         
+STM10            30.85      0          0          0          0         
+STM11            31.29      0          0          0          0         
+STM12            31.44      0          0          0          0         
+STM32            30.87      0          0          0          0         
+STM33            29.54      0          0          0          0         
+STM34            29.71      0          0          0          0         
+STM35            29.75      0          0          0          0         
+STM36            29.38      0          0          0          0         
+STM31            31.63      0          0          0          0         
+STM30            31.87      0          0          0          0         
+STM29            32.18      0          0          0          0         
+STM28            31.34      0          0          0          0         
+STM27            32.30      0          0          0          0         
+STM19            30.59      0          0          0          0         
+STM18            33.16      0          0          0          0         
+STM17            34.15      0          0          0          0         
+STM16            32.44      0          0          0          0         
+STM15            32.47      0          0          0          0         
+STM14            32.5       0          0          0          0         
+STM22            31.47      0          0          0          0         
+STM23            31.60      0          0          0          0         
+STM24            31.25      0          0          0          0         
+STM25            30.73      0          0          0          0         
+STM26            30.61      0          0          0          0         
+STM20            30.60      0          0          0          0         
+STM21            30.71      0          0          0          0         
+SEM1             30.86      4          0          0          0         
+SEM2             31.10      4          0          0          0         
+SEM3             31.13      4          0          0          0         
+SEM4             31.25      4          0          0          0         
+SEM5             24.34      5.6        0          0          0         
+SEM6             25.08      5.2        0          0          0         
+SEM7             27.47      4.39       0          0          0         
+SEM8             26.56      5.14       0          0          0         
+SEM19            18.89      11.7       0          0          0         
+SEM18            21.02      12.14      0          0          0         
+SEM17            21.95      12.2       0          0          0         
+SEM16            21.77      10.67      0          0          0         
+SEM15            21.93      10.54      0          0          0         
+SEM14            21.95      10.55      0          0          0         
+SEM27            32.30      4          0          0          0         
+SEM28            31.34      4          0          0          0         
+SEM29            25.98      6.23       0          0          0         
+SEM31            31.63      4          0          0          0         
+SEM32            26.96      3.91       0          0          0         
+SEM13            25.89      6          0          0          0         
+SEM12            27.03      4.41       0          0          0         
+SEM11            28.08      3.21       0          0          0         
+SEM10            30.85      4          0          0          0         
+SEM20            17.70      12.9       0          0          0         
+SEM21            17.61      13.1       0          0          0         
+SEM22            20.87      10.6       0          0          0         
+SEM23            21.38      10.22      0          0          0         
+SEM24            21.85      9.4        0          0          0         
+SEM25            22.99      7.74       0          0          0         
+SEM33            24.40      5.14       0          0          0         
+SEM34            24.63      5.08       0          0          0         
+SEM35            23.80      5.95       0          0          0         
+SEM9             26.77      6.08       0          0          0         
+SEM30            31.87      4          0          0          0         
+SEM36            22.86      6.52       0          0          0         
+SEM26            23.27      7.34       0          0          0         
+SEM17A           21.95      12.2       0          0          0         
+
+[OUTFALLS]
+;;Name           Elevation  Type       Stage Data       Gated    Route To        
+;;-------------- ---------- ---------- ---------------- -------- ----------------
+Out1             32.5       FREE                        NO                       
+Out2             30.85      FREE                        NO                       
+Out3             31.7       FREE                        NO                       
+
+[CONDUITS]
+;;Name           From Node        To Node          Length     Roughness  InOffset   OutOffset  InitFlow   MaxFlow   
+;;-------------- ---------------- ---------------- ---------- ---------- ---------- ---------- ---------- ----------
+ST1              STM2             STM1             146.36     0.016      0          0          0          0         
+ST2              STM3             STM2             598.56     0.016      0          0          0          0         
+ST3              STM4             STM3             89.5       0.016      0          0          0          0         
+ST4              STM4             STM5             603.31     0.016      0          0          0          0         
+ST21             STM22            STM21            269.30     0.016      0          0          0          0         
+ST22             STM23            STM22            140.99     0.016      0          0          0          0         
+ST23             STM23            STM24            247.14     0.016      0          0          0          0         
+ST24             STM24            STM25            298.98     0.016      0          0          0          0         
+ST25             STM25            STM26            339.78     0.016      0          0          0          0         
+ST2A             STM2             STM20            248.60     0.016      0          0          0          0         
+ST19             STM2             STM19            39.66      0.016      0          0          0          0         
+ST18             STM18            STM19            241.93     0.016      0          0          0          0         
+ST17             STM17            STM18            179        0.016      0          0          0          0         
+ST16             STM17            STM16            302.28     0.016      0          0          0          0         
+ST15             STM15            STM16            212.71     0.016      0          0          0          0         
+ST14             STM14            STM15            260.08     0.016      0          0          0          0         
+ST31             STM31            STM4             290.61     0.016      0          0          0          0         
+ST30             STM30            STM31            181.79     0.016      0          0          0          0         
+ST29             STM29            STM30            261.05     0.016      0          0          0          0         
+ST27             STM27            STM28            256.61     0.016      0          0          0          0         
+ST7              STM7             STM8             208.25     0.016      0          0          0          0         
+ST9              STM9             STM10            245.70     0.016      0          0          0          0         
+ST10             STM11            STM10            39.86      0.016      0          0          0          0         
+ST11             STM12            STM11            137        0.016      0          0          0          0         
+ST32             STM9             STM32            126.21     0.016      0          0          0          0         
+ST9A             STM9             STM33            157.88     0.016      0          0          0          0         
+ST33             STM34            STM33            54.60      0.016      0          0          0          0         
+ST34             STM35            STM34            272.21     0.016      0          0          0          0         
+ST35             STM35            STM36            138.58     0.016      0          0          0          0         
+ST17A            STM17            STM30            684.29     0.016      0          0          0          0         
+ST30A            STM30            STM8             639.25     0.016      0          0          0          0         
+ST20             STM21            STM20            32.57      0.016      0          0          0          0         
+ST5              STM6             STM5             69.94      0.016      0          0          0          0         
+ST8              STM9             STM8             240.78     0.016      0          0          0          0         
+SE21             SEM22            SEM21            269.30     0.01       0          0          0          0         
+SE22             SEM23            SEM22            140.99     0.01       0          0          0          0         
+SE23             SEM24            SEM23            247.14     0.01       0          0          0          0         
+SE24             SEM25            SEM24            298.98     0.01       0          0          0          0         
+SE25             SEM26            SEM25            339.78     0.01       0          0          0          0         
+SE1              SEM2             SEM1             146.36     0.01       0          0          0          0         
+SE2              SEM3             SEM2             598.56     0.01       0          0          0          0         
+SE3              SEM4             SEM3             89.5       0.01       0          0          0          0         
+SE4              SEM4             SEM5             603.31     0.01       0          0          0          0         
+SE5              SEM6             SEM5             64.94      0.01       0          0          0          0         
+SE6              SEM7             SEM6             226.19     0.01       0          0          0          0         
+SE7              SEM8             SEM7             208.25     0.01       0          0          0          0         
+SE8              SEM9             SEM8             240.78     0.01       0          0          0          0         
+SE32             SEM32            SEM9             126.21     0.01       0          0          0          0         
+SE9A             SEM9             SEM33            157.88     0.01       0          0          0          0         
+SE33             SEM34            SEM33            54.60      0.01       0          0          0          0         
+SE34             SEM34            SEM35            272.21     0.01       0          0          0          0         
+SE35             SEM35            SEM36            138.58     0.01       0          0          0          0         
+SE9              SEM10            SEM9             245.70     0.01       0          0          0          0         
+SE10             SEM10            SEM11            39.86      0.01       0          0          0          0         
+SE11             SEM11            SEM12            137        0.01       0          0          0          0         
+SE12             SEM12            SEM13            52         0.01       0          0          0          0         
+SE31             SEM31            SEM4             290.61     0.01       0          0          0          0         
+SE30             SEM30            SEM31            181.79     0.01       0          0          0          0         
+SE29             SEM30            SEM29            261.05     0.01       0          0          0          0         
+SE28             SEM28            SEM29            265.95     0.01       0          0          0          0         
+SE27             SEM27            SEM28            257.61     0.01       0          0          0          0         
+SE20             SEM20            SEM21            32.57      0.01       0          0          0          0         
+SE18             SEM19            SEM18            241.93     0.01       0          0          0          0         
+SE15             SEM15            SEM16            212.71     0.01       0          0          0          0         
+SE14             SEM14            SEM15            260.08     0.01       0          0          0          0         
+SE30A            SEM30            SEM8             639.25     0.01       0          0          0          0         
+SE17A            SEM30            SEM17            684.29     0.01       0          0          0          0         
+SE13             SEM17            SEM21            930.84     0.01       0          0          0          0         
+SE19             SEM19            SEM2             39.66      0.01       0          0          0          0         
+SE2A             SEM2             SEM20            428.60     0.01       0          0          0          0         
+ST6              STM7             STM6             226.19     0.016      0          0          0          0         
+ST28             STM29            STM28            265.95     0.016      0          0          0          0         
+SE16             SEM17A           SEM16            302.28     0.01       0          0          0          0         
+SE17             SEM18            SEM17A           179        0.01       0          0          0          0         
+C1               STM14            Out1             100        0.01       0          0          0          0         
+C2               STM10            Out2             100        0.01       0          0          0          0         
+C3               STM8             Out3             100        0.01       0          0          0          0         
+
+[XSECTIONS]
+;;Link           Shape        Geom1            Geom2      Geom3      Geom4      Barrels    Culvert   
+;;-------------- ------------ ---------------- ---------- ---------- ---------- ---------- ----------
+ST1              STREET       HarrisburgBlvd  
+ST2              STREET       HarrisburgBlvd  
+ST3              STREET       HarrisburgBlvd  
+ST4              STREET       HarrisburgBlvd  
+ST21             STREET       CapitolSt       
+ST22             STREET       CapitolSt       
+ST23             STREET       CapitolSt       
+ST24             STREET       CapitolSt       
+ST25             STREET       CapitolSt       
+ST2A             STREET       N72ndSt         
+ST19             STREET       N72ndSt         
+ST18             STREET       N72ndSt         
+ST17             STREET       N72ndSt         
+ST16             STREET       N72ndSt         
+ST15             STREET       N72ndSt         
+ST14             STREET       N72ndSt         
+ST31             STREET       73rdSt          
+ST30             STREET       73rdSt          
+ST29             STREET       73rdSt          
+ST27             STREET       73rdSt          
+ST7              STREET       74thSt          
+ST9              STREET       74thSt          
+ST10             STREET       AvenueE         
+ST11             STREET       AvenueE         
+ST32             STREET       ShermanSt       
+ST9A             STREET       ShermanSt       
+ST33             STREET       ShermanSt       
+ST34             STREET       ShermanSt       
+ST35             STREET       ShermanSt       
+ST17A            STREET       AvenueC         
+ST30A            STREET       AvenueC         
+ST20             STREET       N72ndSt         
+ST5              STREET       74thSt          
+ST8              STREET       74thSt          
+SE21             CIRCULAR     2.5              0          0          0          1                    
+SE22             CIRCULAR     2.5              0          0          0          1                    
+SE23             CIRCULAR     2.5              0          0          0          1                    
+SE24             CIRCULAR     2                0          0          0          1                    
+SE25             CIRCULAR     2                0          0          0          1                    
+SE1              CIRCULAR     1.75             0          0          0          1                    
+SE2              CIRCULAR     1.75             0          0          0          1                    
+SE3              CIRCULAR     1.75             0          0          0          1                    
+SE4              CIRCULAR     1.5              0          0          0          1                    
+SE5              CIRCULAR     1.5              0          0          0          1                    
+SE6              CIRCULAR     1.5              0          0          0          1                    
+SE7              CIRCULAR     1.5              0          0          0          1                    
+SE8              CIRCULAR     1.5              0          0          0          1                    
+SE32             CIRCULAR     1.5              0          0          0          1                    
+SE9A             CIRCULAR     1.5              0          0          0          1                    
+SE33             CIRCULAR     1.5              0          0          0          1                    
+SE34             CIRCULAR     1.5              0          0          0          1                    
+SE35             CIRCULAR     1.5              0          0          0          1                    
+SE9              CIRCULAR     1.5              0          0          0          1                    
+SE10             CIRCULAR     2                0          0          0          1                    
+SE11             CIRCULAR     2                0          0          0          1                    
+SE12             CIRCULAR     2                0          0          0          1                    
+SE31             CIRCULAR     1.25             0          0          0          1                    
+SE30             CIRCULAR     1.25             0          0          0          1                    
+SE29             CIRCULAR     2                0          0          0          1                    
+SE28             CIRCULAR     2                0          0          0          1                    
+SE27             CIRCULAR     1.5              0          0          0          1                    
+SE20             CIRCULAR     3                0          0          0          1                    
+SE18             CIRCULAR     3.5              0          0          0          1                    
+SE15             CIRCULAR     3                0          0          0          1                    
+SE14             CIRCULAR     3                0          0          0          1                    
+SE30A            CIRCULAR     2                0          0          0          1                    
+SE17A            CIRCULAR     3                0          0          0          1                    
+SE13             CIRCULAR     3                0          0          0          1                    
+SE19             CIRCULAR     3.5              0          0          0          1                    
+SE2A             CIRCULAR     3.5              0          0          0          1                    
+ST6              STREET       74thSt          
+ST28             STREET       73rdSt          
+SE16             CIRCULAR     3                0          0          0          1                    
+SE17             CIRCULAR     3.5              0          0          0          1                    
+C1               CIRCULAR     1                0          0          0          1                    
+C2               CIRCULAR     1                0          0          0          1                    
+C3               CIRCULAR     1                0          0          0          1                    
+
+[STREETS]
+;;Name           Tcrown   Hcurb    Sx       nRoad    a        W        Sides    Tback    Sback    nBack   
+;;-------------- -------- -------- -------- -------- -------- -------- -------- -------- -------- --------
+HarrisburgBlvd   25       0.5      2        0.016    0        0        2        0        0        0       
+AvenueB          8.5      0.5      2        0.016    0        0        2        0        0        0       
+CapitolSt        21.5     0.5      2        0.016    0        0        2        0        0        0       
+N72ndSt          10.5     0.5      2        0.016    0        0        2        0        0        0       
+AvenueF          11.5     0.5      2        0.016    0        0        2        0        0        0       
+73rdSt           12       0.5      2        0.016    0        0        2        0        0        0       
+74thSt           10       0.5      2        0.016    0        0        2        0        0        0       
+AvenueC          7.75     0.5      2        0.016    0        0        2        0        0        0       
+ShermanSt        14       0.5      2        0.016    0        0        2        0        0        0       
+AvenueE          12       0.5      2        0.016    0        0        2        0        0        0       
+
+[INLETS]
+;;Name           Type             Parameters:
+;;-------------- ---------------- -----------
+CurbInlet        CURB             2        0.5      VERTICAL
+GrateInlet       GRATE            2        2        P_BAR-50x100    
+
+[INLET_USAGE]
+;;Conduit        Inlet            Node             Number    %Clogged  Qmax      aLocal    wLocal    Placement
+;;-------------- ---------------- ---------------- --------- --------- --------- --------- --------- --------- ---------
+ST3   GrateInlet   SEM3   1   80   0   0   0
+ST4   GrateInlet   SEM5   1   80   0   0   0
+ST21   GrateInlet   SEM22   2   80   0   0   0
+ST22   GrateInlet   SEM23   1   80   0   0   0
+ST23   GrateInlet   SEM24   1   80   0   0   0
+ST24   GrateInlet   SEM25   1   80   0   0   0
+ST25   GrateInlet   SEM26   3   80   0   0   0
+ST2A   GrateInlet   SEM20   1   80   0   0   0
+ST19   GrateInlet   SEM19   1   80   0   0   0
+ST17   GrateInlet   SEM18   2   80   0   0   0
+ST16   GrateInlet   SEM16   1   80   0   0   0
+ST15   GrateInlet   SEM16   2   80   0   0   0
+ST14   GrateInlet   SEM15   2   80   0   0   0
+ST31   GrateInlet   SEM4   2   80   0   0   0
+ST30   GrateInlet   SEM31   2   80   0   0   0
+ST29   GrateInlet   SEM30   1   80   0   0   0
+ST27   GrateInlet   SEM28   1   80   0   0   0
+ST7   GrateInlet   SEM8   1   80   0   0   0
+ST9   GrateInlet   SEM10   1   80   0   0   0
+ST10   GrateInlet   SEM10   2   80   0   0   0
+ST32   GrateInlet   SEM32   1   80   0   0   0
+ST9A   GrateInlet   SEM33   1   80   0   0   0
+ST34   GrateInlet   SEM34   1   80   0   0   0
+ST35   GrateInlet   SEM36   2   80   0   0   0
+ST17A   CurbInlet   SEM30   1   80   0   0   0
+ST30A   CurbInlet   SEM8   2   80   0   0   0
+ST20   CurbInlet   SEM20   1   80   0   0   0
+ST5   GrateInlet   SEM5   1   80   0   0   0
+ST8   GrateInlet   SEM8   1   80   0   0   0
+ST6   GrateInlet   SEM6   1   80   0   0   0
+ST28   GrateInlet   SEM28   2   80   0   0   0
+
+[TIMESERIES]
+;;Name           Date       Time       Value     
+;;-------------- ---------- ---------- ----------
+;TimeSeries from Sample Inlet Model
+TimeSeries1                 0:00       0.29      
+TimeSeries1                 0:05       0.33      
+TimeSeries1                 0:10       0.38      
+TimeSeries1                 0:15       0.64      
+TimeSeries1                 0:20       0.81      
+TimeSeries1                 0:25       1.57      
+TimeSeries1                 0:30       2.85      
+TimeSeries1                 0:35       1.18      
+TimeSeries1                 0:40       0.71      
+TimeSeries1                 0:45       0.42      
+TimeSeries1                 0:50       0.35      
+TimeSeries1                 0:55       0.3       
+TimeSeries1                 1:00       0.2       
+TimeSeries1                 1:05       0.19      
+TimeSeries1                 1:10       0.18      
+TimeSeries1                 1:15       0.17      
+TimeSeries1                 1:20       0.17      
+TimeSeries1                 1:25       0.16      
+TimeSeries1                 1:30       0.15      
+TimeSeries1                 1:35       0.15      
+TimeSeries1                 1:40       0.14      
+TimeSeries1                 1:45       0.14      
+TimeSeries1                 1:50       0.13      
+TimeSeries1                 1:55       0.13      
+
+[REPORT]
+;;Reporting Options
+SUBCATCHMENTS ALL
+NODES ALL
+LINKS ALL
+
+[TAGS]
+
+[MAP]
+DIMENSIONS -4263.990 -731.826 12781.782 10574.368
+Units      None
+
+[COORDINATES]
+;;Node           X-Coord            Y-Coord           
+;;-------------- ------------------ ------------------
+STM1             -1673.114          3172.961          
+STM2             -443.576           3152.659          
+STM3             2809.842           3165.249          
+STM4             3429.511           3176.275          
+STM5             6901.119           3152.659          
+STM6             7172.707           3554.137          
+STM7             7255.364           4711.340          
+STM8             7326.214           5549.721          
+STM9             7490.710           6837.144          
+STM10            7621.418           8076.674          
+STM11            7326.214           8053.058          
+STM12            6582.298           8053.058          
+STM32            6688.571           6848.622          
+STM33            8341.718           6801.389          
+STM34            8672.347           6813.198          
+STM35            10136.563          6825.006          
+STM36            11022.177          6825.006          
+STM31            3547.593           4557.833          
+STM30            3642.058           5526.105          
+STM29            3760.140           6848.622          
+STM28            3854.606           8182.948          
+STM27            3996.304           9458.232          
+STM19            -408.151           3459.671          
+STM18            -325.494           4616.874          
+STM17            -254.645           5502.488          
+STM16            -65.714            7061.170          
+STM15            16.944             8135.715          
+STM14            111.409            9470.040          
+STM22            949.791            802.829           
+STM23            1799.980           838.253           
+STM24            3143.985           862.697           
+STM25            4656.744           868.773           
+STM26            6676.763           885.486           
+STM20            -538.041           1086.225          
+STM21            -573.466           861.870           
+SEM1             -1686.720          2642.345          
+SEM2             -904.402           2625.338          
+SEM3             2780.060           2585.865          
+SEM4             3760.140           2550.441          
+SEM5             7196.323           2538.633          
+SEM6             7763.117           3329.781          
+SEM7             7786.733           4345.286          
+SEM8             7869.390           5844.926          
+SEM19            -870.388           3744.393          
+SEM18            -788.755           4683.174          
+SEM17            -1128.893          5921.277          
+SEM16            -639.094           7159.380          
+SEM15            -530.250           8247.823          
+SEM14            -448.617           9513.137          
+SEM27            4397.782           9446.424          
+SEM28            4256.084           8159.331          
+SEM29            4149.810           6789.581          
+SEM31            3949.071           4581.450          
+SEM32            6676.763           6399.911          
+SEM13            6629.530           8702.508          
+SEM12            6912.927           8395.495          
+SEM11            7361.638           8371.879          
+SEM10            8022.897           8383.687          
+SEM20            -1022.177          1027.184          
+SEM21            -1506.313          259.652           
+SEM22            878.941            295.076           
+SEM23            1752.748           283.268           
+SEM24            3137.910           309.842           
+SEM25            4598.522           283.268           
+SEM33            8294.485           6388.103          
+SEM34            8660.539           6388.103          
+SEM35            10124.755          6376.295          
+SEM9             7893.007           6376.295          
+SEM30            4055.345           5880.351          
+SEM36            11022.177          6376.295          
+SEM26            6676.763           306.885           
+SEM17A           -727.530           5732.501          
+Out1             105.070            9912.352          
+Out2             7831.835           8077.205          
+Out3             8088.204           5593.022          
+
+[VERTICES]
+;;Link           X-Coord            Y-Coord           
+;;-------------- ------------------ ------------------
+
+[Polygons]
+;;Subcatchment   X-Coord            Y-Coord           
+;;-------------- ------------------ ------------------
+S1               -1704.079          10060.450         
+S1               1380.086           10020.994         
+S1               2110.027           9139.804          
+S1               2103.450           9060.891          
+S1               1978.506           8600.568          
+S1               -1664.623          8942.522          
+S1               -1664.623          10014.418         
+S2               1952.201           8580.840          
+S2               1998.234           7706.226          
+S2               1893.017           7416.880          
+S2               -2006.577          7778.562          
+S2               -1664.623          8962.251          
+S3               5753.155           10053.874         
+S3               5818.916           9922.353          
+S3               5220.496           8751.817          
+S3               2096.874           9034.587          
+S3               2123.179           9146.380          
+S3               2938.608           10047.298         
+S4               5240.224           8258.614          
+S4               5181.039           7390.576          
+S4               2011.386           7725.954          
+S4               1978.506           8574.264          
+S4               2116.603           9028.011          
+S4               5240.224           8718.937          
+S5               1860.137           7377.424          
+S5               1846.985           6364.713          
+S5               1741.768           6121.399          
+S5               -1993.425          6456.777          
+S5               -2000.001          7765.410          
+S6               5167.887           7384.000          
+S6               5253.376           7186.718          
+S6               5200.768           6101.671          
+S6               1860.137           6338.409          
+S6               1893.017           7370.848          
+S6               2024.538           7706.226          
+S7               6877.659           9659.311          
+S7               7403.743           9415.998          
+S7               6943.419           8133.669          
+S7               5259.952           8252.038          
+S7               5253.376           8718.937          
+S7               5851.796           9935.505          
+S8               6930.267           8113.941          
+S8               6936.843           7449.760          
+S8               5266.528           7232.751          
+S8               5207.344           7384.000          
+S8               5266.528           8225.734          
+S9               9613.294           10053.874         
+S9               9646.174           9705.344          
+S9               9350.252           9304.205          
+S9               7410.319           9448.878          
+S9               6897.387           9705.344          
+S9               7094.668           10053.874         
+S11              7495.807           7436.608          
+S11              6989.452           7384.000          
+S11              6949.995           7430.032          
+S11              6943.419           8107.365          
+S11              7390.590           9330.509          
+S12              9330.524           9271.325          
+S12              9376.556           8521.656          
+S12              8449.334           7739.106          
+S12              7903.522           7403.728          
+S12              7522.111           7462.912          
+S12              7397.167           9330.509          
+S12              7436.623           9409.422          
+S13              11974.094          8002.148          
+S13              9830.303           8159.973          
+S13              9396.284           8501.927          
+S13              9350.252           9271.325          
+S13              9646.174           9679.039          
+S13              11987.246          9534.366          
+S14              7002.604           7370.848          
+S14              7048.636           6713.243          
+S14              6903.963           6154.279          
+S14              5470.385           5470.371          
+S14              5246.800           6095.095          
+S14              5259.952           7213.023          
+S14              6923.691           7423.456          
+S15              7864.066           6627.755          
+S15              7081.516           6719.819          
+S15              7022.332           7384.000          
+S15              7508.959           7430.032          
+S15              7916.674           7357.696          
+S16              7857.490           6581.722          
+S16              7929.826           6246.344          
+S16              6917.115           6134.551          
+S16              7088.092           6686.939          
+S17              8475.638           5825.477          
+S17              7962.706           6246.344          
+S17              7890.370           6594.874          
+S17              7942.978           7351.120          
+S17              8449.334           7673.346          
+S18              9389.708           6752.699          
+S18              9310.796           5292.818          
+S18              9139.818           5042.928          
+S18              8482.214           5818.901          
+S18              8462.486           7673.346          
+S18              9389.708           8482.199          
+S19              9823.727           8146.821          
+S19              10415.571          7574.705          
+S19              10389.267          6746.123          
+S19              9422.588           6805.308          
+S19              9409.436           8462.471          
+S20              10382.691          6693.515          
+S20              10461.603          6042.487          
+S20              9521.229           5411.186          
+S20              9343.676           5319.122          
+S20              9422.588           6785.580          
+S21              11987.246          7410.304          
+S21              11198.120          7377.424          
+S21              10770.677          7443.184          
+S21              10422.147          7627.313          
+S21              9876.335           8120.517          
+S21              11987.246          7962.692          
+S22              10770.677          7160.414          
+S22              10777.254          6127.975          
+S22              10494.484          6055.639          
+S22              10415.571          6713.243          
+S22              10435.299          7574.705          
+S22              10750.949          7410.304          
+S23              10796.982          6121.399          
+S23              11283.609          6141.127          
+S23              11178.392          6522.538          
+S23              10803.558          7186.718          
+S24              10816.710          7193.294          
+S24              10770.677          7410.304          
+S24              11184.968          7351.120          
+S24              11165.240          6548.842          
+S25              11993.822          6016.182          
+S25              11296.761          6141.127          
+S25              11198.120          6548.842          
+S25              11204.696          7351.120          
+S25              11987.246          7364.272          
+S26              1715.464           5187.601          
+S26              1636.551           4924.559          
+S26              -2006.577          5246.785          
+S26              -1993.425          6430.473          
+S26              1715.464           6101.671          
+S27              5200.768           6068.791          
+S27              5450.657           5503.251          
+S27              5463.809           5134.992          
+S27              5398.049           4977.167          
+S27              1741.768           5220.481          
+S27              1748.344           6101.671          
+S27              1860.137           6318.681          
+S28              8067.923           5016.624          
+S28              5483.537           5174.449          
+S28              5490.114           5450.643          
+S28              6917.115           6108.247          
+S29              8469.062           5792.597          
+S29              9106.938           5023.200          
+S29              9106.938           4931.135          
+S29              9047.754           4806.190          
+S29              8087.651           5036.352          
+S29              6963.148           6121.399          
+S29              7936.402           6226.616          
+S32              1636.551           4852.223          
+S32              1636.551           4582.605          
+S32              1327.477           3892.120          
+S32              -947.834           4076.249          
+S32              -1980.273          4773.310          
+S32              -1986.849          5213.905          
+S33              5398.049           4911.407          
+S33              5384.897           4207.770          
+S33              5174.463           3767.175          
+S33              3247.682           3925.000          
+S33              1682.584           4595.757          
+S33              1689.160           4865.375          
+S33              1781.224           5174.449          
+S34              9034.602           4418.204          
+S34              8995.145           3905.272          
+S34              8942.537           3806.631          
+S34              6035.925           4082.825          
+S34              5417.777           4214.346          
+S34              5430.929           4931.135          
+S34              5490.114           5121.840          
+S34              8107.379           4964.015          
+S34              9028.026           4733.854          
+S37              -2006.577          2103.436          
+S37              -1697.503          1899.578          
+S37              -1118.811          2057.404          
+S37              -822.889           3359.460          
+S37              -993.867           4043.369          
+S37              -2000.001          4733.854          
+S38              -960.986           4056.521          
+S38              1320.901           3839.512          
+S38              1268.293           3122.723          
+S38              -776.857           3379.189          
+S39              3234.530           3859.240          
+S39              3234.530           2044.251          
+S39              2425.677           1998.219          
+S39              1307.749           2609.791          
+S39              1347.205           3832.936          
+S39              1676.008           4556.301          
+S40              5167.887           3681.687          
+S40              5167.887           2596.639          
+S40              3938.167           1925.883          
+S40              3254.258           2024.523          
+S40              3247.682           3878.968          
+S41              6055.653           4030.217          
+S41              8232.324           2136.316          
+S41              7982.434           1925.883          
+S41              5772.883           2083.708          
+S41              5200.768           2616.367          
+S41              5213.920           3747.447          
+S41              5417.777           4161.738          
+S42              8935.961           3767.175          
+S42              8949.113           3451.525          
+S42              8284.933           2162.620          
+S42              6101.686           4023.641          
+S42              8922.809           3786.903          
+S46              1294.597           3070.114          
+S46              1274.869           2636.095          
+S46              978.947            2465.118          
+S46              -790.009           3273.972          
+S46              -783.433           3346.308          
+S47              965.795            2445.390          
+S47              295.038            2017.947          
+S47              -1092.507          2057.404          
+S47              -790.009           3241.092          
+S48              288.462            1965.339          
+S48              150.365            709.314           
+S48              -1638.319          1347.191          
+S48              -1658.047          1866.698          
+S48              -1112.235          2037.675          
+S49              1314.325           761.923           
+S49              189.821            735.619           
+S49              314.766            1991.643          
+S49              1288.021           2603.215          
+S50              2379.644           1952.187          
+S50              2392.796           -211.332          
+S50              2050.842           -211.332          
+S50              1531.335           137.198           
+S50              1327.477           748.771           
+S50              1320.901           2550.607          
+S51              3925.015           1879.850          
+S51              3938.167           -204.756          
+S51              2432.253           -204.756          
+S51              2438.829           1971.915          
+S51              3214.802           2011.371          
+S52              5733.427           2017.947          
+S52              5746.579           -198.180          
+S52              3951.319           -185.028          
+S52              3964.471           1893.002          
+S52              5181.039           2583.487          
+S53              7989.011           1860.122          
+S53              7942.978           -211.332          
+S53              5759.731           -185.028          
+S53              5772.883           2044.251          
+S61              130.637            683.010           
+S61              38.572             196.383           
+S61              -250.774           -191.604          
+S61              -1631.743          663.282           
+S61              -1625.167          1294.582          
+S62              1307.749           702.738           
+S62              1498.454           163.503           
+S62              84.605             268.719           
+S62              189.821            709.314           
+S63              1478.726           143.775           
+S63              2011.386           -217.908          
+S63              -231.045           -204.756          
+S63              71.453             196.383           
+
+[SYMBOLS]
+;;Gage           X-Coord            Y-Coord           
+;;-------------- ------------------ ------------------
+Gage1            -3489.182          9587.834          
+
+
+[PROFILES]
+;;Name           Links     
+;;-------------- ----------
+"STM9-35         " ST9A ST33 ST34
+"SE9-35          " SE9A SE33 SE34
