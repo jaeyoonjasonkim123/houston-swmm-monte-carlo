@@ -1,0 +1,138 @@
+{
+  "3.inp": {
+    "original_path_under_Materials": "Final_SWMM/0,50,80% SWMM result/050323/SWMM/3_Updated_Magnolia Park_SWMM.inp",
+    "source_sha256": "b73364ecc99393c3b1bbef87c2dad488730ce740dd69183301b0bdcde8129b05",
+    "copy_sha256": "b4589c4935675d5786e1e931720479da8e40135fa399bf8b4d90a48d332cf2c5"
+  },
+  "3a.inp": {
+    "original_path_under_Materials": "Final_SWMM/0,50,80% SWMM result/050323/SWMM/3a_Updated_Magnolia Park_SWMM.inp",
+    "source_sha256": "951b52b856f665a0f8e3113715acee40851886eca0f1d8e01d2c1f4cfb6bf690",
+    "copy_sha256": "951b52b856f665a0f8e3113715acee40851886eca0f1d8e01d2c1f4cfb6bf690"
+  },
+  "3a_sep.inp": {
+    "original_path_under_Materials": "Final_SWMM/0,50,80% SWMM result/050323/SWMM/Backup/1_3a_Updated_Magnolia Park_SWMM.inp",
+    "source_sha256": "3e44413c2c88153897d298aded83769bf3c04e877926039285603dc7bd66f764",
+    "copy_sha256": "278524e179cb01421c9a1a85db6a0e810219bb5d2cacc90506bb8718d43e4c8c"
+  },
+  "3a_sep_alt.inp": {
+    "original_path_under_Materials": "Final_SWMM/0,50,80% SWMM result/050323/SWMM/Backup/0_3a_Updated_Magnolia Park_SWMM.inp",
+    "source_sha256": "e6f724136ff202a756dee9ade81c0bbd64be0426ea918507d5944116d30af0b4",
+    "copy_sha256": "e0b46bbea06c65f21ab7e9d4c918a5e4a628cd8e6663cab8c61817c930e6959d"
+  },
+  "Gage1.dat": {
+    "original_path_under_Materials": "Final_SWMM/SWMM/Rainfall/Gage1.dat",
+    "source_sha256": "6799ed50827301e1dfc281a69eb1da6c49c51ee025433b344c367a8dccee3ab2",
+    "copy_sha256": "bc294979fa8e0344d956209c6993897e0b62b7abe219db870328e6b6a261281d"
+  },
+  "archive_0.csv": {
+    "original_path_under_Materials": "Final_SWMM/0,50,80% SWMM result/050323/csv files_swmm output/inlet_swmm_0_perc_clogged_output.csv",
+    "source_sha256": "234a0a5dad132a89237fa87aaa4fa81240775586f766800375e77f2862a11f7b",
+    "columns": [
+      [
+        "system",
+        "",
+        "rainfall"
+      ],
+      [
+        "system",
+        "",
+        "runoff"
+      ],
+      [
+        "link",
+        "ST4",
+        "flow"
+      ],
+      [
+        "node",
+        "SEM5",
+        "lateral_inflow"
+      ],
+      [
+        "system",
+        "",
+        "outflow"
+      ],
+      [
+        "system",
+        "",
+        "flooding"
+      ]
+    ],
+    "copy_sha256": "16322608b810f0e4b01370b693447494b4f1cc91bbe3aceef5ce6aa48c531269"
+  },
+  "archive_50.csv": {
+    "original_path_under_Materials": "Final_SWMM/0,50,80% SWMM result/050323/csv files_swmm output/inlet_swmm_50_perc_clogged_output.csv",
+    "source_sha256": "b8f34a2c796834238fecf3c64a0391aa861f3c1e70dc235f835ef5e56523469a",
+    "columns": [
+      [
+        "system",
+        "",
+        "rainfall"
+      ],
+      [
+        "system",
+        "",
+        "runoff"
+      ],
+      [
+        "link",
+        "ST4",
+        "flow"
+      ],
+      [
+        "node",
+        "SEM5",
+        "lateral_inflow"
+      ],
+      [
+        "system",
+        "",
+        "outflow"
+      ],
+      [
+        "system",
+        "",
+        "flooding"
+      ]
+    ],
+    "copy_sha256": "dc64fbc07f8d5c7b5e582d1a76d681ad8aa0d9fa1c8299fdfcc5e2d0c93964a5"
+  },
+  "archive_80.csv": {
+    "original_path_under_Materials": "Final_SWMM/0,50,80% SWMM result/050323/csv files_swmm output/inlet_swmm_80_perc_clogged_output.csv",
+    "source_sha256": "c5898e97e1bf74777813e4f4b7157a4a865d5a3b287e0a8b70012cefd2553321",
+    "columns": [
+      [
+        "system",
+        "",
+        "rainfall"
+      ],
+      [
+        "system",
+        "",
+        "runoff"
+      ],
+      [
+        "link",
+        "ST4",
+        "flow"
+      ],
+      [
+        "node",
+        "SEM5",
+        "lateral_inflow"
+      ],
+      [
+        "system",
+        "",
+        "outflow"
+      ],
+      [
+        "system",
+        "",
+        "flooding"
+      ]
+    ],
+    "copy_sha256": "4bed93bfc717f59d817f6fe207096559ea7134d196398acd30d735a287d62e54"
+  }
+}
